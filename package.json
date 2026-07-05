@@ -1,0 +1,26 @@
+{
+  "name": "pi-omlx-integration",
+  "version": "1.0.0",
+  "description": "Bridges OMLX's ProcessMemoryEnforcer with Pi's context compaction. Displays memory status in the footer and auto-triggers compaction when memory approaches hard limits.",
+  "keywords": [
+    "pi-package",
+    "omlx",
+    "memory",
+    "compaction",
+    "llm"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.js"
+    ]
+  },
+  "type": "module",
+  "homepage": "https://github.com/leandrohrmonteiro/pi-omlx-integration",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leandrohrmonteiro/pi-omlx-integration.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leandrohrmonteiro/pi-omlx-integration/issues"
+  }
+}

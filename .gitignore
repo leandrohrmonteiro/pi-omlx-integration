@@ -1,0 +1,13 @@
+# Environment-specific config (never commit real keys)
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*~
+.vscode/
+.idea/
